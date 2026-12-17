@@ -1,1 +1,3 @@
-# tds-ga6-q2-1797538959
+# TDS GA6 Q2
+
+Automated chart data extraction agent.
